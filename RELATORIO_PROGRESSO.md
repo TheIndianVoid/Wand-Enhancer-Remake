@@ -131,4 +131,4 @@ Os testes e diagnósticos acima foram concluídos sem alterar arquivos-fonte do 
 ## 7. Publicação no GitHub (`TheIndianVoid/Wand-Enhancer-Remake`) (23/12/2026)
 
 - **Aprovação:** executável testado e aprovado pelo usuário.
-- **Publicação:** inicializando repositório Git na branch `main`, realizando commit da source completa e criando a Release `v2.2.1.0` com o executável compilado (`WandEnhancer.exe`) em `https://github.com/TheIndianVoid/Wand-Enhancer-Remake`.
+- **Publicação:** repositório inicializado na branch `main`, commit `c98e97c` enviado para `https://github.com/TheIndianVoid/Wand-Enhancer-Remake` (`281` arquivos) e Release `v2.2.1.0` publicada com `WandEnhancer.exe` anexado em `https://github.com/TheIndianVoid/Wand-Enhancer-Remake/releases/tag/v2.2.1.0`.
