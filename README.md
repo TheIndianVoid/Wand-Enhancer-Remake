@@ -8,34 +8,9 @@ An updated, fully working recreation of **k1tbyte**'s classic **Wand Enhancer** 
 
 ## Features
 
-- **Activate Wand Pro** — Unlocks Pro-gated features (`ProMember` flag + subscription state) in Wand.
-- **Disable Updates** — Prevents Squirrel / `ACTION_CHECK_FOR_UPDATE` from overwriting patched files.
-- **DevTools on F12** — Enables detached Chromium DevTools toggle via `F12` in any Wand window.
-- **Remote Access / Web Panel (Beta)** — Injects the local `web-panel` (`bridge.cjs` + renderer scripts) and supports custom `.js` scripts.
-- **Static & Supervised Modes** — Supports both on-disk Electron ASAR integrity fuse clearing (`Static`) and runtime suspended-process memory fuse clearing (`Supervised`), plus automatic auxiliary service compatibility (`WinVerifyTrust`, ASAR, and fuse checks).
-- **Backup & Restore** — Automatically backs up `app.asar` and `app.asar.unpacked` before patching and supports 1-click full restore.
+- Cannot say it here (sryy), you need to build or open to check by yourself, send to an AI agent to check for you if you want
 
----
-
-## Project Structure
-
-```text
-Wand-Enhancer-Remake/
-├── AsarSharp/                  # .NET ASAR archive reader/extractor/packer library
-├── WandEnhancer/               # WPF (.NET Framework 4.8) desktop application & patch engine
-│   ├── Core/                   # Patch strategies, JS AST/cursor applier, fuse wire & config
-│   ├── Patches/                # Embedded JS payloads injected into Wand's ASAR
-│   ├── View/ & Style/          # WPF UI (custom Wand Tool layout)
-│   └── Locale/                 # Multi-language XAML dictionaries
-├── web-panel/                  # Local web remote control panel & Electron bridge (Vite + TS)
-├── packages/                   # NuGet dependencies (ILRepack, Newtonsoft.Json, etc.)
-├── assets/                     # Application icon (appicon.ico)
-└── scripts/                    # Auxiliary integrity regression test harness
-```
-
----
-
-## How to Build the Executable
+## How to Build the Executable:
 
 ### Prerequisites
 
